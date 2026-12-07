@@ -12,6 +12,13 @@
 
 ---
 
+## 마인크래프트 건축(SouthKorea Minecraft Builder)
+* 전 **코블록스 팀 소속** 유로외주 건축
+* 전 **PixelArt 팀 소속** 유로외주 건축
+* 지금은 소속X.
+
+---
+
 ## 🛠️ 기술 스택 (Tech Stacks)
 
 ### 💻 Backend & Systems
